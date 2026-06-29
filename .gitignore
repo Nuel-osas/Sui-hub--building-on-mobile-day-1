@@ -1,0 +1,36 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+.pnpm-store/
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Expo
+.expo/
+.expo-shared/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# iOS / Swift
+DerivedData/
+*.xcuserstate
+xcuserdata/
+Pods/
+*.ipa
+*.xcarchive
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
